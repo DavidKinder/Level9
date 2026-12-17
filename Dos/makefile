@@ -1,12 +1,13 @@
 # Makefile for DOS Level9, Borland C 4.5
 
 CC = bcc +bcc.cfg
-LINK = tlink -c -x -L\dosapps\bc45\lib
+LINK = tlink -c -x -Lc:\bc45\lib
 
 all : level9.exe
 
 clean :
-  del *.exe *.obj
+  del *.obj
+  del *.exe
 
 tidy :
   del *.obj
